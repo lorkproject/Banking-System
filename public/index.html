@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KhmerBank — Account System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <header>
+    <div class="logo">KB</div>
+    <div class="header-title">
+      <span class="bank-name">KhmerBank</span>
+      <span class="bank-sub">Live · MySQL-Backed</span>
+    </div>
+    <div class="header-right">
+      <span class="db-status" id="db-status">
+        <span class="dot"></span> Connecting…
+      </span>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Account Cards -->
+    <div class="accounts-grid" id="accounts-grid">
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+    </div>
+
+    <!-- Statement -->
+    <div class="statement-panel">
+      <div class="statement-tabs" id="statement-tabs"></div>
+      <div class="statement-body" id="statement-body">
+        <div class="empty-state">Select an account to view statement.</div>
+      </div>
+      <div class="statement-footer" id="statement-footer"></div>
+    </div>
+
+    <!-- Prototype Info Box -->
+    <div class="proto-box">
+      <div class="proto-title">⬡ Prototype Chain</div>
+      <div class="proto-chain">
+        <div class="proto-node parent">BankAccount.prototype<div class="proto-methods">deposit() · withdraw() · getBalance() · printStatement()</div></div>
+        <div class="proto-arrow">inherits ↓</div>
+        <div class="proto-node child">SavingsAccount.prototype<div class="proto-methods">applyInterest() <span class="inherited">+ all above inherited ✅</span></div></div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="bank.js"></script>
+</body>
+</html>
